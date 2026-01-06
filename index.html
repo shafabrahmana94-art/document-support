@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shafa Brahmana Tungga Dewa | Document Support</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Inter, Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #1a1a1a, #0b0b0b);
+      color: #eaeaea;
+      min-height: 100vh;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 80px 20px;
+    }
+
+    section {
+      margin-bottom: 100px;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      text-align: center;
+      padding-top: 120px;
+    }
+
+    .hero h1 {
+      font-size: 3.2rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      letter-spacing: -1px;
+    }
+
+    .hero h2 {
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: #b5b5b5;
+      margin-bottom: 28px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #cfcfcf;
+      margin-bottom: 50px;
+    }
+
+    /* ===== BUTTONS ===== */
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      position: relative;
+      padding: 14px 34px;
+      border-radius: 999px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      transition: all 0.3s ease;
+      overflow: hidden;
+    }
+
+    .btn.primary {
+      background: linear-gradient(135deg, #ffffff, #dcdcdc);
+      color: #000;
+      box-shadow: 0 10px 30px rgba(255,255,255,0.15);
+    }
+
+    .btn.primary::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.6),
+        transparent
+      );
+      transform: translateX(-100%);
+      transition: 0.5s;
+    }
+
+    .btn.primary:hover::after {
+      transform: translateX(100%);
+    }
+
+    .btn.secondary {
+      border: 1px solid #2a2a2a;
+      color: #eaeaea;
+      background: transparent;
+    }
+
+    .btn.secondary:hover {
+      background: #161616;
+      border-color: #3a3a3a;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+    }
+
+    /* ===== SECTION ===== */
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      letter-spacing: -0.5px;
+    }
+
+    .section-desc {
+      max-width: 700px;
+      color: #bdbdbd;
+      line-height: 1.7;
+      margin-bottom: 50px;
+    }
+
+    /* ===== SERVICES ===== */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: linear-gradient(180deg, #141414, #0f0f0f);
+      border: 1px solid #1f1f1f;
+      border-radius: 18px;
+      padding: 30px;
+      transition: 0.35s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: #2f2f2f;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #c9c9c9;
+      line-height: 1.6;
+    }
+
+    /* ===== CONTACT ===== */
+    .contact-box {
+      background: linear-gradient(180deg, #121212, #0d0d0d);
+      border: 1px solid #1f1f1f;
+      border-radius: 22px;
+      padding: 50px 30px;
+      text-align: center;
+    }
+
+    .contact-box p {
+      color: #cfcfcf;
+      margin-bottom: 40px;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 0.85rem;
+      color: #777;
+      border-top: 1px solid #1a1a1a;
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+      <h1>Shafa Brahmana Tungga Dewa</h1>
+      <h2>Document & Content Support</h2>
+      <p>
+        I help individuals and small businesses prepare clear, accurate,
+        and well-structured documents ready for submission or use.
+      </p>
+
+      <div class="btn-group">
+        <a href="#contact" class="btn primary">Get in Touch</a>
+        <a href="#services" class="btn secondary">View Services</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section>
+      <h2 class="section-title">About</h2>
+      <p class="section-desc">
+        This website is built to offer reliable document support services.
+        I focus on clarity, accuracy, and consistency to ensure documents are easy to read and professionally prepared.
+        <br><br>
+        <strong>I prioritize accuracy, confidentiality, and clear communication in every task.</strong>
+      </p>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <h2 class="section-title">Services</h2>
+      <p class="section-desc">
+        Practical services designed to save your time and keep your documents clean and professional.
+      </p>
+
+      <div class="services">
+        <div class="card">
+          <h3>Document Formatting</h3>
+          <p>Clean layout, spacing, headings, and structure.</p>
+        </div>
+        <div class="card">
+          <h3>Data Entry</h3>
+          <p>Accurate typing and data input from various sources.</p>
+        </div>
+        <div class="card">
+          <h3>PDF to Word Conversion</h3>
+          <p>Editable Word files with neat formatting.</p>
+        </div>
+        <div class="card">
+          <h3>Content Typing</h3>
+          <p>Clear and organized text typing for documents.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="contact-box">
+        <h2 class="section-title">Contact</h2>
+        <p>
+          Send your document through any platform below,
+          and I will respond as soon a possible
+        </p>
+
+        <div class="btn-group">
+          <a href="https://wa.me/082232391335" class="btn primary">WhatsApp</a>
+          <a href="mailto:shafabrahmana640@gmail.com" class="btn secondary">Email</a>
+          <a href="https://github.com/shafabrahmana94-art" class="btn secondary">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 Shafa Brahmana Tungga Dewa — All rights reserved
+  </footer>
+
+</body>
+</html>
